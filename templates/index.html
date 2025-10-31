@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Perfis LinkedIn - Sistema de Recrutamento</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sistema de Análise de Perfis LinkedIn</h1>
+            <p class="subtitle">Encontre os melhores candidatos para sua vaga</p>
+        </header>
+
+        <main>
+            <!-- Formulário de Descrição da Vaga -->
+            <section class="card">
+                <h2>Descrição da Vaga</h2>
+                <form id="vagaForm">
+                    <div class="form-group">
+                        <label for="titulo">Título da Vaga *</label>
+                        <input type="text" id="titulo" name="titulo" required
+                               placeholder="Ex: Cientista de Dados Sênior">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="escolaridade">Grau de Escolaridade Mínimo *</label>
+                        <select id="escolaridade" name="escolaridade" required>
+                            <option value="">Selecione...</option>
+                            <option value="Técnico">Técnico</option>
+                            <option value="Graduação">Graduação</option>
+                            <option value="Especialização">Especialização</option>
+                            <option value="Mestrado">Mestrado</option>
+                            <option value="Doutorado">Doutorado</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experiencia_minima">Tempo de Experiência Mínimo (anos) *</label>
+                        <input type="number" id="experiencia_minima" name="experiencia_minima"
+                               min="0" max="50" required placeholder="Ex: 5">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="conhecimentos_obrigatorios">Conhecimentos Obrigatórios *</label>
+                        <textarea id="conhecimentos_obrigatorios" name="conhecimentos_obrigatorios"
+                                  rows="3" required
+                                  placeholder="Separe por vírgula. Ex: Python, Machine Learning, SQL"></textarea>
+                        <small>Digite os conhecimentos separados por vírgula</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="conhecimentos_desejaveis">Conhecimentos Desejáveis</label>
+                        <textarea id="conhecimentos_desejaveis" name="conhecimentos_desejaveis"
+                                  rows="3"
+                                  placeholder="Separe por vírgula. Ex: TensorFlow, AWS, Docker"></textarea>
+                        <small>Digite os conhecimentos separados por vírgula</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="observacoes">Outras Observações</label>
+                        <textarea id="observacoes" name="observacoes"
+                                  rows="4"
+                                  placeholder="Informações adicionais sobre a vaga..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="btnAnalisar">
+                        <span id="btnText">Analisar Candidatos</span>
+                        <span id="btnLoading" class="loading" style="display: none;">
+                            Analisando...
+                        </span>
+                    </button>
+                </form>
+            </section>
+
+            <!-- Resultados -->
+            <section id="resultados" style="display: none;">
+                <div class="card">
+                    <h2>Estatísticas da Análise</h2>
+                    <div class="stats-container">
+                        <div class="stat-box">
+                            <div class="stat-value" id="totalAnalisados">0</div>
+                            <div class="stat-label">Perfis Analisados</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value" id="pontuacaoMedia">0%</div>
+                            <div class="stat-label">Pontuação Média</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value" id="pontuacaoMaxima">0%</div>
+                            <div class="stat-label">Pontuação Máxima</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>Top 5 Candidatos Mais Aderentes</h2>
+                    <div id="candidatosList"></div>
+                </div>
+            </section>
+
+            <!-- Mensagem de Erro -->
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 - Sistema de Análise de Perfis LinkedIn</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

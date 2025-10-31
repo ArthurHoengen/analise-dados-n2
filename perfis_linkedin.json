@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "nome": "Maria Silva Santos",
+    "linkedin_url": "https://www.linkedin.com/in/maria-silva-santos",
+    "escolaridade": "Mestrado",
+    "area_formacao": "Ciência da Computação",
+    "conhecimentos": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "TensorFlow",
+      "PyTorch",
+      "SQL",
+      "Docker",
+      "Git",
+      "AWS",
+      "Data Analysis"
+    ],
+    "anos_experiencia": 8,
+    "cargo_atual": "Senior Data Scientist",
+    "empresa_atual": "Tech Solutions Inc.",
+    "resumo": "Cientista de dados com 8 anos de experiência em projetos de ML e IA. Especialista em deep learning e processamento de linguagem natural.",
+    "certificacoes": [
+      "AWS Certified Machine Learning",
+      "TensorFlow Developer Certificate"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "João Pedro Oliveira",
+    "linkedin_url": "https://www.linkedin.com/in/joao-pedro-oliveira",
+    "escolaridade": "Graduação",
+    "area_formacao": "Engenharia de Software",
+    "conhecimentos": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "MongoDB",
+      "Express",
+      "Git"
+    ],
+    "anos_experiencia": 4,
+    "cargo_atual": "Full Stack Developer",
+    "empresa_atual": "Web Innovations",
+    "resumo": "Desenvolvedor full stack focado em tecnologias JavaScript. Experiência em desenvolvimento de aplicações web escaláveis.",
+    "certificacoes": []
+  },
+  {
+    "id": 3,
+    "nome": "Ana Carolina Mendes",
+    "linkedin_url": "https://www.linkedin.com/in/ana-carolina-mendes",
+    "escolaridade": "Doutorado",
+    "area_formacao": "Inteligência Artificial",
+    "conhecimentos": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "TensorFlow",
+      "Keras",
+      "OpenCV",
+      "NumPy",
+      "Pandas",
+      "Scikit-learn",
+      "R",
+      "MATLAB"
+    ],
+    "anos_experiencia": 12,
+    "cargo_atual": "Lead AI Researcher",
+    "empresa_atual": "AI Labs Research",
+    "resumo": "Pesquisadora em IA com PhD e 12 anos de experiência. Especialista em visão computacional e redes neurais profundas.",
+    "certificacoes": [
+      "Google Professional Machine Learning Engineer",
+      "Deep Learning Specialization (Coursera)"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Carlos Eduardo Lima",
+    "linkedin_url": "https://www.linkedin.com/in/carlos-eduardo-lima",
+    "escolaridade": "Graduação",
+    "area_formacao": "Análise e Desenvolvimento de Sistemas",
+    "conhecimentos": [
+      "Python",
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Statistics",
+      "Data Visualization",
+      "Pandas",
+      "NumPy"
+    ],
+    "anos_experiencia": 3,
+    "cargo_atual": "Junior Data Analyst",
+    "empresa_atual": "Business Analytics Co.",
+    "resumo": "Analista de dados júnior com experiência em análise estatística e visualização de dados.",
+    "certificacoes": [
+      "Microsoft Power BI Data Analyst"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Fernanda Costa Rodrigues",
+    "linkedin_url": "https://www.linkedin.com/in/fernanda-costa-rodrigues",
+    "escolaridade": "Mestrado",
+    "area_formacao": "Estatística",
+    "conhecimentos": [
+      "Python",
+      "R",
+      "Machine Learning",
+      "Statistics",
+      "Data Mining",
+      "SQL",
+      "Tableau",
+      "Scikit-learn",
+      "Pandas",
+      "A/B Testing"
+    ],
+    "anos_experiencia": 6,
+    "cargo_atual": "Data Scientist",
+    "empresa_atual": "Analytics Plus",
+    "resumo": "Cientista de dados com forte background em estatística. Experiência em modelagem preditiva e testes A/B.",
+    "certificacoes": [
+      "SAS Certified Specialist"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Roberto Alves Pereira",
+    "linkedin_url": "https://www.linkedin.com/in/roberto-alves-pereira",
+    "escolaridade": "Graduação",
+    "area_formacao": "Sistemas de Informação",
+    "conhecimentos": [
+      "Java",
+      "Spring Boot",
+      "Hibernate",
+      "MySQL",
+      "REST API",
+      "Microservices",
+      "Docker",
+      "Git"
+    ],
+    "anos_experiencia": 5,
+    "cargo_atual": "Backend Developer",
+    "empresa_atual": "Enterprise Systems Ltd.",
+    "resumo": "Desenvolvedor backend especializado em Java e microserviços. Experiência em sistemas corporativos.",
+    "certificacoes": [
+      "Oracle Certified Professional Java SE"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Juliana Ferreira Santos",
+    "linkedin_url": "https://www.linkedin.com/in/juliana-ferreira-santos",
+    "escolaridade": "Mestrado",
+    "area_formacao": "Ciência de Dados",
+    "conhecimentos": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn",
+      "SQL",
+      "NoSQL",
+      "Apache Spark",
+      "Big Data",
+      "AWS"
+    ],
+    "anos_experiencia": 7,
+    "cargo_atual": "Senior Machine Learning Engineer",
+    "empresa_atual": "ML Solutions Corp.",
+    "resumo": "Engenheira de ML com expertise em NLP e big data. Desenvolveu diversos modelos em produção.",
+    "certificacoes": [
+      "AWS Certified Machine Learning",
+      "Google Cloud Professional ML Engineer"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Pedro Henrique Costa",
+    "linkedin_url": "https://www.linkedin.com/in/pedro-henrique-costa",
+    "escolaridade": "Técnico",
+    "area_formacao": "Informática",
+    "conhecimentos": [
+      "Python",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "MySQL",
+      "Git"
+    ],
+    "anos_experiencia": 2,
+    "cargo_atual": "Junior Developer",
+    "empresa_atual": "StartCode Tech",
+    "resumo": "Desenvolvedor júnior em início de carreira. Conhecimentos básicos em desenvolvimento web.",
+    "certificacoes": []
+  },
+  {
+    "id": 9,
+    "nome": "Mariana Souza Lima",
+    "linkedin_url": "https://www.linkedin.com/in/mariana-souza-lima",
+    "escolaridade": "Graduação",
+    "area_formacao": "Ciência da Computação",
+    "conhecimentos": [
+      "Python",
+      "Machine Learning",
+      "Data Science",
+      "TensorFlow",
+      "Keras",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Scikit-learn"
+    ],
+    "anos_experiencia": 5,
+    "cargo_atual": "Machine Learning Engineer",
+    "empresa_atual": "DataTech Industries",
+    "resumo": "Engenheira de ML com 5 anos de experiência. Foco em desenvolvimento de modelos preditivos.",
+    "certificacoes": [
+      "TensorFlow Developer Certificate"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Lucas Barbosa Silva",
+    "linkedin_url": "https://www.linkedin.com/in/lucas-barbosa-silva",
+    "escolaridade": "Mestrado",
+    "area_formacao": "Engenharia de Computação",
+    "conhecimentos": [
+      "Python",
+      "C++",
+      "Machine Learning",
+      "Computer Vision",
+      "OpenCV",
+      "TensorFlow",
+      "CUDA",
+      "ROS",
+      "Linux"
+    ],
+    "anos_experiencia": 6,
+    "cargo_atual": "Computer Vision Engineer",
+    "empresa_atual": "Vision AI Labs",
+    "resumo": "Engenheiro especializado em visão computacional e processamento de imagens em tempo real.",
+    "certificacoes": [
+      "NVIDIA Deep Learning Institute"
+    ]
+  }
+]
